@@ -1,0 +1,30 @@
+{
+  "name": "OrderCreateEvent",
+  "namespace": "com.ecommerce.event",
+  "type": "record",
+  "fields": [
+    {
+      "name": "id",
+      "type": "long"
+    },
+    {
+      "name": "items",
+      "type": {
+        "type": "array",
+        "items": {
+          "type": "record",
+          "name": "OrderItem",
+          "fields": [
+            {
+              "name": "productName", "type": "string"
+            },
+            {
+              "name": "qty",
+              "type": "double"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "OrderStatusEvent",
+  "namespace": "com.ecommerce.event",
+  "type": "record",
+  "fields": [
+    {
+      "name": "status",
+      "type": "string"
+    },
+    {
+      "name": "OrderId",
+      "type": "long"
+    }
+  ]
+}
